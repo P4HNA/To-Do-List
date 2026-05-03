@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A to do list </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: rgb(82, 41, 41);">
+    
+    <div class="container container-function" style="width: 100%; height: auto;">
+        <div class="innerContainer inner_Container" id="innerContainer-animate">      
+            <div class="container-use">
+                <button class="btnFlipBack" onclick="FlipItBack()">FlipBack</button>
+        <h1>To-Do-List</h1><br>
+        <div class="Box">
+            <input type="text" name="txtBox" id="txtBox">
+        </div>
+        <div class="SecondContainerForUse">
+                <ul id="TheListUse">
+
+                </ul>
+            </div>
+    </div>
+    <div class="container-trashbin">
+        <button class="btnFlipFront" onclick="FlipItFront()">FlipFront</button>
+        <h1>Trash Bin </h1>
+        <h2 style="margin-top: 0; color: red;">Note:</h2>
+        <p style="padding: 0px 35px; text-align: center; color: red;"> This is where your recently completed items from the to-do list appear.</p>
+        <button  class="btnClear" onclick="ClearAllTrash()">Clear</button>
+        <div class="SecondContainerForTrashbin">
+            <ul id="TheListTrashbin">
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="background_blur">
+        <div class="popupContainer">
+            <h1 style="margin: 0;">Note :</h1>
+            <p style="font-size: 1em;">
+                 This action is permanent and cannot be undone. Once confirmed, all associated data will be removed and will no longer be recoverable. Please take a moment to review your decision carefully before proceeding. If you are certain you wish to continue, confirm below</p><span id="highlight">Are you sure you want to proceed?</span>
+            
+            <div class="containerBtns">
+                <button id="ProceedBtn" onclick="ConfirmBtn()">Confirm</button>
+                <button id="CancelBtn" onclick="CancelBtn()">Cancel</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
